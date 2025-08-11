@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+.bg-Register {
+  background: url("./assets/img/Login-Register.png") no-repeat left top;
+  background-size: contain;
+  width: 100%;
+}
+
+.register{
+  background: url("./assets/img/Register.png") no-repeat left top;
+  background-size: contain;
+  width: 100%;
+}
+
+.register-bg{
+border-radius: 30px;
+border: 2px solid rgba(255, 255, 255, 0.3);
+backdrop-filter: blur(42px);
+-webkit-backdrop-filter: blur(42px);
+display: flex;
+align-items: center;
+padding: 5px;
+}
+
+.glass-effect {
+  backdrop-filter: blur(42px);
+  -webkit-backdrop-filter: blur(42px);
+  background: linear-gradient(93deg, rgba(168, 160, 160, 0.605) 0.01%, rgba(124, 123, 123, 0.299) 100%);
+}
+
+.dark-gradient-bg {
+  background: linear-gradient(169deg, #0f123b 0%, #090d2e 58.69%, #020515 100%);
+  width: 100%;
+  height: 672px;
+}
+
+.dark-gradient-bg2 {
+  background: linear-gradient(169deg, #0f123b 0%, #090d2e 58.69%, #020515 100%);
+  width: 1520px;
+  height: 767px;
+}
+
+.dash-bg{
+  background: url("./assets/img/dash_bg.png") no-repeat;
+  background-size: contain;
+  width: 100%;
+  height: 900px;
+}
+
+.dashboard {
+  background: url("./assets/img/Dashboard-img.png") no-repeat;
+  background-size: contain;
+  height: 980px;
+}
+
